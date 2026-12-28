@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#110e1b">
+  <meta name="description" content="Sổ. — Ghi chép thu chi, quản lý ngân sách và mục tiêu tài chính cá nhân.">
+  <title>Sổ. — Tài chính cá nhân</title>
+  <link rel="icon" href="assets/images/logo-so.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&family=Instrument+Sans:wght@400;500;600;700&family=Source+Code+Pro:wght@500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/base.css">
+</head>
+<body class="min-h-screen bg-background font-body text-on-surface antialiased">
+  <div class="landing-page">
+    <header class="landing-header">
+      <div class="landing-container landing-header-inner">
+        <a class="landing-brand" href="./index.html" aria-label="Sổ. — Trang chủ">
+          <img src="assets/images/logo-so.jpg" alt="" class="landing-logo">
+          <span><strong>Sổ.</strong><small>TÀI CHÍNH CÁ NHÂN</small></span>
+        </a>
+        <label class="landing-search">
+          <svg class="landing-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"></circle><path d="m15.4 15.4 4.1 4.1"></path></svg>
+          <input id="landing-search-input" type="search" placeholder="Tìm công cụ, mẫu ngân sách" aria-label="Tìm công cụ, mẫu ngân sách">
+        </label>
+        <nav class="landing-nav" aria-label="Điều hướng trang chủ">
+          <a href="#solutions">Giải pháp nổi bật</a>
+          <a href="#tools">Công cụ phổ biến</a>
+          <a href="#overview" data-open-view="overview">Tổng quan</a>
+          <a href="#transactions" data-open-view="transactions">Thu chi</a>
+          <a href="#goals" data-open-view="goals">Mục tiêu</a>
+        </nav>
+        <div class="landing-account">
+          <a class="landing-login" href="#login" data-auth-view="login">Đăng nhập</a>
+          <a class="landing-register" href="#register" data-auth-view="register">Đăng ký</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="landing-container landing-hero" aria-labelledby="landing-title">
+        <div class="landing-hero-copy">
+          <span class="landing-badge"><span></span> Phiên bản Sổ. 2026</span>
+          <h1 id="landing-title">Kiểm soát dòng tiền cá nhân rõ ràng từng đồng</h1>
+          <p>Ghi chép thu chi trong vài giây, nhận cảnh báo khi chạm ngưỡng ngân sách và theo dõi tài sản riêng tư qua một bảng điều khiển trực quan.</p>
+          <div class="landing-hero-actions">
+            <a class="landing-button landing-button-primary" href="#overview" data-open-view="overview">
+              <svg class="landing-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1"></rect><rect x="14" y="4" width="6" height="6" rx="1"></rect><rect x="4" y="14" width="6" height="6" rx="1"></rect><rect x="14" y="14" width="6" height="6" rx="1"></rect></svg>
+              Tổng quan tài chính
+            </a>
+            <a class="landing-button landing-button-secondary" href="#transactions" data-open-view="transactions">Thu chi &amp; Ngân sách</a>
+          </div>
+        </div>
+        <aside class="landing-balance-card" aria-label="Tóm tắt tài sản ròng">
+          <div class="landing-balance-heading">
+            <span class="landing-balance-icon" aria-hidden="true"><svg class="landing-icon" viewBox="0 0 24 24"><path d="m3 9 9-5 9 5M5 10v8m4-8v8m6-8v8m4-8v8M3 20h18M2 9h20"></path></svg></span>
+            <span><strong>Tổng tài sản ròng</strong><small>Cập nhật tháng 12, 2026</small></span>
+            <b>+12,4%</b>
+          </div>
+          <div class="landing-net-worth">148.250.000 <small>₫</small></div>
+          <p class="landing-balance-note">Tiết kiệm ròng tháng này: +18.400.000 ₫</p>
+          <div class="landing-balance-stats">
+            <div><span>THU NHẬP</span><strong>32.500.000 ₫</strong></div>
+            <div><span>CHI TIÊU</span><strong>14.100.000 ₫</strong></div>
+          </div>
+          <div class="landing-budget">
+            <div><span>Hạn mức chi tiêu tháng 12</span><strong>70,5% <small>(14,1M / 20M)</small></strong></div>
+            <span class="landing-budget-track"><i></i></span>
+          </div>
+        </aside>
+      </section>
+
+      <section class="landing-container landing-section" id="solutions" aria-labelledby="solutions-title">
+        <div class="landing-section-heading">
+          <p class="landing-eyebrow">GIẢI PHÁP NỔI BẬT</p>
+          <h2 id="solutions-title">Ba trụ cột quản lý tài chính tinh gọn</h2>
+          <p>Mọi công cụ cần thiết để bạn nắm rõ tiền đi đâu và tích lũy đều đặn mỗi tháng.</p>
+        </div>
+        <div class="landing-feature-grid">
+          <article class="landing-card">
+            <span class="landing-feature-icon violet" aria-hidden="true"><svg class="landing-icon" viewBox="0 0 24 24"><path d="M7 3h10v18l-2.5-1.6L12 21l-2.5-1.6L7 21zM10 8h4m-4 4h4m-4 4h2"></path></svg></span>
+            <h3>Ghi chép thu chi tức thì</h3>
+            <p>Phân loại tự động theo danh mục ăn uống, nhà ở, di chuyển và đồng bộ số dư ví ngân hàng.</p>
+          </article>
+          <article class="landing-card">
+            <span class="landing-feature-icon rose" aria-hidden="true"><svg class="landing-icon" viewBox="0 0 24 24"><path d="M11 3a9 9 0 1 0 9.9 10H11zM14 3.5V10h6.5A9 9 0 0 0 14 3.5z"></path></svg></span>
+            <h3>Cảnh báo hạn mức thông minh</h3>
+            <p>Nhận tín hiệu sớm khi một nhóm chi tiêu chạm 80% ngân sách tháng.</p>
+          </article>
+          <article class="landing-card">
+            <span class="landing-feature-icon mint" aria-hidden="true"><svg class="landing-icon" viewBox="0 0 24 24"><path d="M4 10a3 3 0 0 1 3-3h9a4 4 0 0 1 4 4v4a3 3 0 0 1-3 3H8l-3 2v-3a4 4 0 0 1-1-3zM9 12h.01M16 12h.01m-4-2v4"></path></svg></span>
+            <h3>Quỹ mục tiêu &amp; dự phòng</h3>
+            <p>Theo dõi tiến độ tích lũy từng quỹ riêng biệt với số liệu rõ ràng và động lực bền vững.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="landing-container landing-section" id="tools" aria-labelledby="tools-title">
+        <div class="landing-section-heading landing-tools-heading">
+          <div>
+            <p class="landing-eyebrow">ĐƯỢC TIN DÙNG NHIỀU NHẤT</p>
+            <h2 id="tools-title">Công cụ &amp; mẫu ngân sách phổ biến</h2>
+            <p>Những công cụ được cộng đồng người dùng Sổ. kích hoạt nhiều nhất để ổn định dòng tiền.</p>
+          </div>
+          <a class="landing-all-tools" href="#overview" data-open-view="overview">Xem tất cả công cụ <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="landing-tool-grid">
+          <article class="landing-card landing-tool-card">
+            <div class="landing-tool-top"><svg class="landing-icon violet-text" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="6" width="16" height="14" rx="2"></rect><path d="M7 6V4h12M15 13h5m-4 0h.01"></path></svg><b class="tool-purple">Phổ biến #1</b></div>
+            <h3>Quy tắc 50/30/20</h3>
+            <p>Tự động chia thu nhập tháng cho thiết yếu, hưởng thụ và tích lũy.</p>
+            <a href="#budgets" data-open-view="budgets">Áp dụng ngay <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="landing-card landing-tool-card">
+            <div class="landing-tool-top"><svg class="landing-icon mint-text" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 8 3v5c0 5-3.4 8.3-8 10-4.6-1.7-8-5-8-10V6z"></path><path d="m9 12 2 2 4-4"></path></svg><b class="tool-green">Tốt nhất tích lũy</b></div>
+            <h3>Quỹ dự phòng 6 tháng</h3>
+            <p>Tính toán mức an toàn tài chính và theo dõi tiến độ đóng góp hằng tháng.</p>
+            <a href="#goals" data-open-view="goals">Thiết lập quỹ <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="landing-card landing-tool-card">
+            <div class="landing-tool-top"><svg class="landing-icon blue-text" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5m0 14h17M7 15l4-4 3 2 6-7"></path><path d="M16 6h4v4"></path></svg><b class="tool-muted">Báo cáo</b></div>
+            <h3>Bảng tài sản ròng</h3>
+            <p>Tổng hợp tiền mặt, tiết kiệm, đầu tư và dư nợ trên một màn hình.</p>
+            <a href="#overview" data-open-view="overview">Xem tổng quan <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="landing-card landing-tool-card">
+            <div class="landing-tool-top"><svg class="landing-icon pink-text" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9m-8 12h4"></path><path d="M12 2v2"></path></svg><b class="tool-pink">Kiểm soát</b></div>
+            <h3>Cảnh báo vượt hạn mức</h3>
+            <p>Nhắc nhở tức thì khi nhóm chi tiêu ăn uống hoặc mua sắm chạm 80%.</p>
+            <a href="#budgets" data-open-view="budgets">Đặt hạn mức <span aria-hidden="true">→</span></a>
+          </article>
+        </div>
+        <p id="landing-search-empty" class="landing-search-empty" role="status" hidden>Không tìm thấy công cụ phù hợp.</p>
+      </section>
+
+      <section class="landing-container landing-cta" aria-labelledby="cta-title">
+        <div>
+          <h2 id="cta-title">Sẵn sàng làm chủ tài chính của bạn?</h2>
+          <p>Trải nghiệm ngay bảng điều khiển tổng quan và trang theo dõi thu chi chi tiết của Sổ.</p>
+        </div>
+        <a class="landing-button landing-button-primary" href="#overview" data-open-view="overview">Tổng quan tài chính</a>
+      </section>
+    </main>
+
+    <footer class="landing-footer" id="support">
+      <div class="landing-container landing-footer-grid">
+        <div class="landing-footer-brand">
+          <a class="landing-brand" href="./index.html">
+            <img src="assets/images/logo-so.jpg" alt="" class="landing-logo">
+            <span><strong>Sổ.</strong></span>
+          </a>
+          <p>Nền tảng quản lý tài chính cá nhân giúp bạn kiểm soát thu chi, giữ vững ngân sách và tích lũy bền vững.</p>
+          <small>© 2026 Sổ. Tài chính cá nhân</small>
+        </div>
+        <div><h2>DANH MỤC TRANG</h2><a href="#solutions">Trang chủ giới thiệu</a><a href="#overview" data-open-view="overview">Tổng quan tài chính</a><a href="#transactions" data-open-view="transactions">Theo dõi thu chi &amp; ngân sách</a><a href="#goals" data-open-view="goals">Mục tiêu tích lũy</a></div>
+        <div><h2>CÔNG CỤ NỔI BẬT</h2><a href="#tools">Quy tắc 50/30/20</a><a href="#tools">Quỹ dự phòng 6 tháng</a><a href="#tools">Bảng tài sản ròng</a><a href="#tools">Cảnh báo hạn mức</a></div>
+        <div><h2>HỖ TRỢ &amp; BẢO MẬT</h2><a href="#support">Hướng dẫn sử dụng</a><a href="#support">Chính sách bảo mật</a><a href="#support">Điều khoản dịch vụ</a><a class="landing-email" href="mailto:hotro@so.finance">hotro@so.finance</a></div>
+      </div>
+    </footer>
+  </div>
+  <div class="app-shell min-h-screen" hidden>
+    <aside id="sidebar" class="sidebar">
+      <a class="brand" href="#home" data-open-view="home" aria-label="Sổ. — Trang chủ">
+        <img src="assets/images/logo-so.jpg" alt="" class="brand-logo">
+        <span class="font-display text-2xl">Sổ<span class="text-secondary">.</span></span>
+      </a>
+      <div class="side-label">KHÔNG GIAN CỦA BẠN</div>
+      <nav class="side-nav" aria-label="Điều hướng chính">
+        <button class="nav-link active" data-view="overview"><span class="material-symbols-outlined">grid_view</span><span>Tổng quan</span></button>
+        <button class="nav-link" data-view="transactions"><span class="material-symbols-outlined">receipt_long</span><span>Thu chi</span><span id="nav-count" class="nav-count"></span></button>
+        <button class="nav-link" data-view="budgets"><span class="material-symbols-outlined">donut_large</span><span>Ngân sách</span></button>
+        <button class="nav-link" data-view="goals"><span class="material-symbols-outlined">savings</span><span>Mục tiêu</span></button>
+      </nav>
+      <div class="side-spacer"></div>
+      <div class="sidebar-tip">
+        <span class="material-symbols-outlined text-secondary">auto_awesome</span>
+        <p>Mỗi bước nhỏ hôm nay sẽ đưa bạn gần hơn tới tự do tài chính.</p>
+        <a href="#goals" data-open-view="goals">Xem mục tiêu <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="profile-auth-actions" aria-label="Tài khoản">
+        <button type="button" data-auth-view="login"><span class="material-symbols-outlined">login</span>Đăng nhập</button>
+        <button type="button" data-auth-view="register"><span class="material-symbols-outlined">person_add</span>Đăng ký</button>
+      </div>
+    </aside>
+
+    <div class="main-column">
+      <header class="topbar">
+        <button id="menu-toggle" class="icon-button mobile-menu" type="button" aria-label="Mở menu"><span class="material-symbols-outlined">menu</span></button>
+        <div class="breadcrumb"><span>Sổ.</span><span class="crumb-slash">/</span><strong id="breadcrumb-current">Tổng quan</strong></div>
+        <div class="topbar-actions">
+          <span class="date-label"><span class="material-symbols-outlined">calendar_today</span>Tháng 12, 2026</span>
+          <button class="icon-button notification-button" type="button" aria-label="Thông báo"><span class="material-symbols-outlined">notifications</span><i></i></button>
+          <div class="top-auth-actions" aria-label="Tài khoản">
+            <button type="button" data-auth-view="login">Đăng nhập</button>
+            <button type="button" data-auth-view="register">Đăng ký</button>
+          </div>
+        </div>
+      </header>
+
+      <main class="content">
+        <section class="view active" id="view-overview" aria-labelledby="page-title">
+          <div class="page-heading">
+            <div><p class="eyebrow">THỨ HAI, 28 THÁNG 12, 2026</p><h1 id="page-title">Chào buổi sáng, Anh <span class="wave">✦</span></h1><p class="subheading">Đây là bức tranh tài chính của bạn trong tháng này.</p></div>
+            <button class="button-primary" data-action="add"><span class="material-symbols-outlined">add</span>Thêm giao dịch</button>
+          </div>
+
+          <div class="summary-grid">
+            <article class="summary-card balance-card">
+              <div class="card-topline"><span class="card-label">TỔNG SỐ DƯ</span><span class="material-symbols-outlined card-icon">account_balance_wallet</span></div>
+              <div class="money-value">48.250.000 <small>₫</small></div>
+              <div class="card-foot"><span class="trend-positive"><span class="material-symbols-outlined">trending_up</span>12,8%</span><span>so với tháng trước</span></div>
+              <div class="balance-decoration" aria-hidden="true"></div>
+            </article>
+            <article class="summary-card">
+              <div class="card-topline"><span class="card-label">TỔNG THU NHẬP</span><span class="icon-tile green"><span class="material-symbols-outlined">south_west</span></span></div>
+              <div class="money-value">32.500.000 <small>₫</small></div>
+              <div class="card-foot"><span class="trend-positive"><span class="material-symbols-outlined">trending_up</span>8,2%</span><span>so với tháng trước</span></div>
+            </article>
+            <article class="summary-card">
+              <div class="card-topline"><span class="card-label">TỔNG CHI TIÊU</span><span class="icon-tile pink"><span class="material-symbols-outlined">north_east</span></span></div>
+              <div class="money-value">18.400.000 <small>₫</small></div>
+              <div class="card-foot"><span class="trend-negative"><span class="material-symbols-outlined">trending_down</span>3,1%</span><span>so với tháng trước</span></div>
+            </article>
+          </div>
+
+          <div class="dashboard-grid">
+            <section class="panel cashflow-panel">
+              <div class="panel-heading"><div><h2>Dòng tiền của bạn</h2><p>Thu nhập và chi tiêu trong 6 tháng gần nhất</p></div><button class="select-button" type="button">6 tháng <span class="material-symbols-outlined">expand_more</span></button></div>
+              <div class="chart-legend"><span><i class="legend-dot income-dot"></i>Thu nhập</span><span><i class="legend-dot expense-dot"></i>Chi tiêu</span></div>
+              <div class="chart-wrap">
+                <div class="chart-ylabels"><span>40tr</span><span>30tr</span><span>20tr</span><span>10tr</span><span>0</span></div>
+                <svg class="cashflow-chart" viewBox="0 0 640 220" role="img" aria-label="Biểu đồ thu nhập và chi tiêu từ tháng 7 đến tháng 12">
+                  <defs><linearGradient id="income-fill" x1="0" x2="0" y1="0" y2="1"><stop offset="0%" stop-color="#7C3AED" stop-opacity=".28"/><stop offset="100%" stop-color="#7C3AED" stop-opacity="0"/></linearGradient></defs>
+                  <path class="grid-line" d="M0 20H640 M0 64H640 M0 108H640 M0 152H640 M0 196H640"/>
+                  <path d="M10 105 C70 99 72 77 132 81 S194 113 254 85 S316 43 376 60 S438 93 498 57 S568 45 630 25 L630 196 L10 196Z" fill="url(#income-fill)"/>
+                  <path class="chart-line income-line" d="M10 105 C70 99 72 77 132 81 S194 113 254 85 S316 43 376 60 S438 93 498 57 S568 45 630 25"/>
+                  <path class="chart-line expense-line" d="M10 151 C70 161 72 137 132 143 S194 155 254 139 S316 122 376 135 S438 142 498 123 S568 138 630 115"/>
+                  <circle cx="630" cy="25" r="4" fill="#A78BFA"/><circle cx="630" cy="115" r="4" fill="#EC4899"/>
+                </svg>
+              </div>
+              <div class="chart-months"><span>Tháng 7</span><span>Tháng 8</span><span>Tháng 9</span><span>Tháng 10</span><span>Tháng 11</span><span>Tháng 12</span></div>
+            </section>
+
+            <section class="panel budget-panel">
+              <div class="panel-heading"><div><h2>Ngân sách tháng</h2><p>Theo dõi hạn mức chi tiêu</p></div><button class="text-link" data-open-view="budgets">Chi tiết <span aria-hidden="true">→</span></button></div>
+              <div class="budget-total"><strong>18,4tr <small>/ 25tr</small></strong><span>Đã sử dụng 74%</span></div>
+              <div class="budget-track"><span style="width:74%"></span></div>
+              <div class="budget-list">
+                <div class="budget-row"><span class="category-icon food"><span class="material-symbols-outlined">restaurant</span></span><div class="budget-info"><strong>Ăn uống</strong><small>5.200.000 / 7.000.000 ₫</small><div class="mini-track"><i style="width:74%;background:#A78BFA"></i></div></div><b>74%</b></div>
+                <div class="budget-row"><span class="category-icon home"><span class="material-symbols-outlined">home</span></span><div class="budget-info"><strong>Nhà cửa</strong><small>6.500.000 / 8.000.000 ₫</small><div class="mini-track"><i style="width:81%;background:#34D399"></i></div></div><b>81%</b></div>
+                <div class="budget-row"><span class="category-icon travel"><span class="material-symbols-outlined">directions_car</span></span><div class="budget-info"><strong>Di chuyển</strong><small>1.200.000 / 2.500.000 ₫</small><div class="mini-track"><i style="width:48%;background:#60A5FA"></i></div></div><b>48%</b></div>
+              </div>
+            </section>
+          </div>
+
+          <section class="panel transactions-panel">
+            <div class="panel-heading"><div><h2>Giao dịch gần đây</h2><p>Các khoản thu chi mới nhất của bạn</p></div><button class="text-link" data-open-view="transactions">Xem tất cả <span aria-hidden="true">→</span></button></div>
+            <div class="table-scroll"><table><thead><tr><th>GIAO DỊCH</th><th>NGÀY</th><th>PHÂN LOẠI</th><th class="amount-cell">SỐ TIỀN</th></tr></thead><tbody id="recent-transactions"></tbody></table></div>
+          </section>
+        </section>
+
+        <section class="view" id="view-transactions" aria-labelledby="transactions-title" hidden>
+          <div class="page-heading"><div><p class="eyebrow">DÒNG TIỀN</p><h1 id="transactions-title">Thu chi</h1><p class="subheading">Tất cả giao dịch thu nhập và chi tiêu của bạn.</p></div><button class="button-primary" data-action="add"><span class="material-symbols-outlined">add</span>Thêm giao dịch</button></div>
+          <div class="panel transactions-panel full-panel">
+            <div class="list-toolbar"><label class="search-box"><span class="material-symbols-outlined">search</span><input id="transaction-search" type="search" placeholder="Tìm giao dịch..."></label><select id="transaction-filter" class="select-button" aria-label="Lọc giao dịch"><option value="all">Tất cả giao dịch</option><option value="income">Thu nhập</option><option value="expense">Chi tiêu</option></select></div>
+            <div class="table-scroll"><table><thead><tr><th>GIAO DỊCH</th><th>NGÀY</th><th>PHÂN LOẠI</th><th class="amount-cell">SỐ TIỀN</th></tr></thead><tbody id="all-transactions"></tbody></table></div>
+            <p id="empty-transactions" class="empty-state" hidden>Chưa có giao dịch phù hợp.</p>
+          </div>
+        </section>
+
+        <section class="view" id="view-budgets" aria-labelledby="budgets-title" hidden>
+          <div class="page-heading"><div><p class="eyebrow">KẾ HOẠCH CHI TIÊU</p><h1 id="budgets-title">Ngân sách tháng</h1><p class="subheading">Chi tiêu có kế hoạch, để dành được nhiều hơn.</p></div><button class="button-secondary" id="budget-period" type="button"><span class="material-symbols-outlined">calendar_month</span>Tháng 12, 2026</button></div>
+          <div class="summary-grid budget-summary">
+            <article class="summary-card"><div class="card-label">TỔNG HẠN MỨC</div><div class="money-value">25.000.000 <small>₫</small></div><div class="card-foot">Trên tất cả danh mục</div></article>
+            <article class="summary-card"><div class="card-label">ĐÃ CHI TIÊU</div><div class="money-value">18.400.000 <small>₫</small></div><div class="card-foot"><span class="trend-negative">73,6%</span><span>hạn mức tháng</span></div></article>
+            <article class="summary-card"><div class="card-label">CÒN LẠI</div><div class="money-value text-success">6.600.000 <small>₫</small></div><div class="card-foot">Còn 3 ngày trong tháng</div></article>
+          </div>
+          <section class="panel full-panel"><div class="panel-heading"><div><h2>Chi tiết theo danh mục</h2><p>Tiến độ sử dụng ngân sách của bạn</p></div><button class="text-link" id="edit-budget" type="button">Chỉnh sửa hạn mức</button></div><div id="budget-details" class="budget-details"></div></section>
+        </section>
+
+        <section class="view" id="view-goals" aria-labelledby="goals-title" hidden>
+          <div class="page-heading"><div><p class="eyebrow">TƯƠNG LAI CỦA BẠN</p><h1 id="goals-title">Mục tiêu tích lũy</h1><p class="subheading">Từng khoản nhỏ hôm nay, thành quả lớn ngày mai.</p></div><button class="button-primary" id="add-goal" type="button"><span class="material-symbols-outlined">add</span>Tạo mục tiêu</button></div>
+          <div class="goal-grid">
+            <article class="panel goal-card"><div class="goal-top"><span class="goal-illustration home-goal"><span class="material-symbols-outlined">home</span></span><span class="goal-status">ĐANG TÍCH LŨY</span></div><h2>Mua nhà đầu tiên</h2><p>Mục tiêu lớn bắt đầu từ kế hoạch rõ ràng.</p><div class="goal-amount"><strong>185.000.000 <small>₫</small></strong><span>/ 500.000.000 ₫</span></div><div class="goal-track"><i style="width:37%"></i></div><div class="goal-bottom"><span>Đạt 37% mục tiêu</span><span class="material-symbols-outlined">schedule</span><span>Tháng 12, 2028</span></div></article>
+            <article class="panel goal-card"><div class="goal-top"><span class="goal-illustration trip-goal"><span class="material-symbols-outlined">flight_takeoff</span></span><span class="goal-status">ĐANG TÍCH LŨY</span></div><h2>Du lịch Nhật Bản</h2><p>Chuyến đi đáng nhớ đang gần hơn mỗi ngày.</p><div class="goal-amount"><strong>24.000.000 <small>₫</small></strong><span>/ 40.000.000 ₫</span></div><div class="goal-track pink-track"><i style="width:60%"></i></div><div class="goal-bottom"><span>Đạt 60% mục tiêu</span><span class="material-symbols-outlined">schedule</span><span>Tháng 06, 2027</span></div></article>
+            <article class="panel add-goal-card"><span class="add-goal-icon material-symbols-outlined">add_circle</span><h2>Bắt đầu mục tiêu mới</h2><p>Tạo một mục tiêu để biến kế hoạch tương lai thành hiện thực.</p><button class="button-secondary" data-add-goal>Tạo mục tiêu</button></article>
+          </div>
+        </section>
+      </main>
+      <footer class="app-footer"><span>© 2026 Sổ. Tài chính cá nhân</span><span>Được thiết kế để bạn an tâm về tiền bạc <span class="text-secondary">♥</span></span></footer>
+    </div>
+  </div>
+
+  <main id="auth-screen" class="auth-screen" hidden>
+    <div class="auth-decoration auth-decoration-one" aria-hidden="true"></div>
+    <div class="auth-decoration auth-decoration-two" aria-hidden="true"></div>
+    <a class="auth-brand" href="#home" data-open-view="home">
+      <img src="assets/images/logo-so.jpg" alt="" class="brand-logo">
+      <span class="font-display">Sổ<span class="text-secondary">.</span></span>
+    </a>
+    <div class="auth-card">
+      <section id="auth-login" class="auth-view" aria-labelledby="login-title" hidden>
+        <div class="auth-heading">
+          <span class="auth-mark material-symbols-outlined">account_balance</span>
+          <p class="eyebrow">CHÀO MỪNG BẠN TRỞ LẠI</p>
+          <h1 id="login-title">Đăng nhập tài khoản</h1>
+          <p>Tiếp tục theo dõi dòng tiền, ngân sách và mục tiêu tích lũy của bạn.</p>
+        </div>
+        <form id="login-form" class="auth-form">
+          <label class="form-label">Tên đăng nhập<input name="username" type="text" autocomplete="username" required placeholder="Nguyễn Minh Anh"></label>
+          <label class="form-label">Mật khẩu<span class="password-field"><input name="password" type="password" autocomplete="current-password" required minlength="8" placeholder="••••••••"><button type="button" data-toggle-password aria-label="Hiện mật khẩu"><span class="material-symbols-outlined">visibility</span></button></span></label>
+          <div class="auth-options"><label class="remember-option"><input name="remember" type="checkbox"> Ghi nhớ đăng nhập trong 30 ngày</label><button type="button" class="auth-inline-link" id="forgot-password">Quên mật khẩu?</button></div>
+          <p class="auth-message" id="login-message" role="status" aria-live="polite"></p>
+          <button class="button-primary auth-submit" type="submit">Đăng nhập <span class="material-symbols-outlined">arrow_forward</span></button>
+        </form>
+        <p class="auth-switch">Chưa có tài khoản? <a href="#register" data-auth-view="register">Đăng ký ngay</a></p>
+      </section>
+
+      <section id="auth-register" class="auth-view" aria-labelledby="register-title" hidden>
+        <div class="auth-heading">
+          <span class="auth-mark material-symbols-outlined">auto_awesome</span>
+          <p class="eyebrow">BẮT ĐẦU HÀNH TRÌNH CỦA BẠN</p>
+          <h1 id="register-title">Tạo tài khoản</h1>
+          <p>Mở cuốn sổ tài chính của riêng bạn — hoàn toàn miễn phí.</p>
+        </div>
+        <form id="register-form" class="auth-form">
+          <label class="form-label">Họ và tên<input name="name" type="text" autocomplete="name" required maxlength="80" placeholder="Nguyễn Văn An"></label>
+          <label class="form-label">Email<input name="email" type="email" autocomplete="email" placeholder="ban@email.com"></label>
+          <label class="form-label">Mật khẩu<span class="password-field"><input name="password" type="password" autocomplete="new-password" required minlength="8" placeholder="Ít nhất 8 ký tự"><button type="button" data-toggle-password aria-label="Hiện mật khẩu"><span class="material-symbols-outlined">visibility</span></button></span></label>
+          <label class="form-label">Xác nhận mật khẩu<input name="confirmPassword" type="password" autocomplete="new-password" required minlength="8" placeholder="Nhập lại mật khẩu"></label>
+          <label class="remember-option consent-option"><input name="consent" type="checkbox" required> Tôi đồng ý với điều khoản sử dụng và chính sách bảo mật.</label>
+          <p class="auth-message" id="register-message" role="status" aria-live="polite"></p>
+          <button class="button-primary auth-submit" type="submit">Tạo tài khoản <span class="material-symbols-outlined">arrow_forward</span></button>
+        </form>
+        <p class="auth-switch">Đã có tài khoản? <a href="#login" data-auth-view="login">Đăng nhập</a></p>
+      </section>
+      <p class="auth-demo-note"><span class="material-symbols-outlined">info</span> Bản giao diện mẫu chưa kết nối dịch vụ xác thực. Không nhập mật khẩu thật.</p>
+    </div>
+    <p class="auth-copyright">© 2026 Sổ. Tài chính cá nhân</p>
+  </main>
+
+  <div id="transaction-modal" class="modal-backdrop" hidden>
+    <section class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-heading"><div><p class="eyebrow">CẬP NHẬT SỔ CỦA BẠN</p><h2 id="modal-title">Thêm giao dịch</h2></div><button id="close-modal" class="icon-button" type="button" aria-label="Đóng"><span class="material-symbols-outlined">close</span></button></div>
+      <form id="transaction-form">
+        <label class="form-label">Tên giao dịch<input name="name" required maxlength="60" placeholder="Ví dụ: Ăn trưa"></label>
+        <div class="form-row"><label class="form-label">Số tiền (₫)<input name="amount" required type="number" min="1" step="1000" placeholder="150000"></label><label class="form-label">Loại giao dịch<select name="type"><option value="expense">Chi tiêu</option><option value="income">Thu nhập</option></select></label></div>
+        <div class="form-row"><label class="form-label">Danh mục<select name="category"><option>Ăn uống</option><option>Nhà cửa</option><option>Di chuyển</option><option>Mua sắm</option><option>Lương</option><option>Khác</option></select></label><label class="form-label">Ngày<input name="date" type="date" required></label></div>
+        <p id="form-message" class="form-message" role="status"></p>
+        <div class="modal-actions"><button class="button-secondary" id="cancel-modal" type="button">Hủy</button><button class="button-primary" type="submit">Lưu giao dịch</button></div>
+      </form>
+    </section>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script>
+    tailwind = {
+      config: {
+        theme: {
+          extend: {
+            colors: {
+              primary: '#7C3AED', secondary: '#A78BFA', accent: '#EC4899',
+              success: '#34D399', background: '#110E1B', surface: '#151221',
+              'surface-low': '#181426', 'surface-card': '#1D182E',
+              'surface-raised': '#26203B', 'on-surface': '#F3EFFA',
+              muted: '#9E97B3', outline: '#2D2645'
+            },
+            fontFamily: {
+              display: ['Alata', 'sans-serif'],
+              body: ['Instrument Sans', 'sans-serif'],
+              mono: ['Source Code Pro', 'monospace']
+            },
+            borderRadius: { card: '16px' }
+          }
+        }
+      }
+    };
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>
